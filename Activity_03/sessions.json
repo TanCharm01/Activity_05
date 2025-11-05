@@ -1,0 +1,42 @@
+[
+  {
+    "title": "CS101 - Introduction to Computer Science",
+    "meta": "Today, 9:00 AM - 10:30 AM",
+    "present": 42,
+    "absent": 3,
+    "attendance": "93% Attendance",
+    "badge": "badge-high"
+  },
+  {
+    "title": "CS201 - Data Structures & Algorithms",
+    "meta": "Yesterday, 2:00 PM - 3:30 PM",
+    "present": 35,
+    "absent": 3,
+    "attendance": "92% Attendance",
+    "badge": "badge-high"
+  },
+  {
+    "title": "CS301 - Database Management Systems",
+    "meta": "Oct 15, 11:00 AM - 12:30 PM",
+    "present": 34,
+    "absent": 8,
+    "attendance": "81% Attendance",
+    "badge": "badge-medium"
+  },
+  {
+    "title": "CS401 - Software Engineering",
+    "meta": "Oct 14, 3:00 PM - 4:30 PM",
+    "present": 32,
+    "absent": 3,
+    "attendance": "91% Attendance",
+    "badge": "badge-high"
+  },
+  {
+    "title": "CS101 - Introduction to Computer Science",
+    "meta": "Oct 13, 9:00 AM - 10:30 AM",
+    "present": 38,
+    "absent": 7,
+    "attendance": "84% Attendance",
+    "badge": "badge-medium"
+  }
+]

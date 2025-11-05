@@ -1,0 +1,25 @@
+[{
+    "code": "CS101",
+    "name": "Introduction to Computer Science",
+    "students": 45,
+    "schedule": "Mon,Wed,Fri"
+},
+{
+    "code": "CS201",
+    "name": "Data Structures & Algorithms",
+    "students": 38,
+    "schedule": "Tue, Thu"
+},
+{
+    "code": "CS301",
+    "name": "Database Management Systems",
+    "students": 42,
+    "schedule": "Mon, Wed"
+},
+{
+    "code": "CS401",
+    "name": "Software Engineering",
+    "students": 35,
+    "schedule": "Tue, Thu, Fri"
+}
+]
